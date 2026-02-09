@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💝 הצעת ולנטיין אינטראקטיבית
 
-## Getting Started
+אפליקציית דפדפן רומנטית ואינטראקטיבית שנבנתה במיוחד להצעת ולנטיין מרגשת!
 
-First, run the development server:
+## ✨ מה קיים באתר?
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+החוויה מחולקת ל-4 שלבים מרכזיים:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1.  **שלב 1: בדיקת אבטחה (Captcha)** 🤖
+    - נראה כמו בדיקת "אני לא רובוט" אמיתית.
+    - כשלוחצים, נפתח חלון עם תמונות של "הגבר הכי חתיך בעולם" (או כל נושא אחר שתבחרו).
+    - צריך לסמן את התמונות כדי להמשיך.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+2.  **שלב 2: המעטפה** 💌
+    - מעטפה אדומה וגדולה במרכז המסך.
+    - בלחיצה, המעטפה נפתחת ומכתב אישי יוצא החוצה.
+    - המכתב קריא וברור, עם כפתור "המשך" בתחתית.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3.  **שלב 3: הפאזל** 🧩
+    - משחק פאזל הזזה קלאסי (3x3).
+    - צריך להרכיב תמונה זוגית כדי להמשיך.
+    - כולל כפתור "אין לי כוח" לפתרון אוטומטי (למקרה שמסתבכים).
 
-## Learn More
+4.  **שלב 4: ההצעה והסיום** 💍
+    - השאלה הגדולה: "האם תהיי הוולנטיין שלי?".
+    - כפתור "כן" שבורח וגדל אם מנסים ללחוץ על "לא".
+    - מסך סיום חגיגי עם קונפטי, תמונה זוגית והקדשה.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🖼️ איך להחליף תמונות?
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+כל התמונות נמצאות בתיקייה `public` בתוך הפרויקט. כדי לשנות אותן, פשוט החליפו את הקבצים הקיימים בקבצים שלכם **באותו השם בדיוק**.
 
-## Deploy on Vercel
+### רשימת הקבצים להחלפה:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| שם הקובץ                 | תיאור          | איפה זה מופיע?                     |
+| :----------------------- | :------------- | :--------------------------------- |
+| `couple-bg.jpg`          | תמונת רקע      | הרקע הראשי של האתר                 |
+| `pazel1.png`             | תמונת הפאזל    | המשחק בשלב 3 (מומלץ תמונה ריבועית) |
+| `couple.JPG`             | תמונת סיום     | התמונה שמופיעה במסך ה"יששש!" בסוף  |
+| `cap1.JPG` עד `cap9.JPG` | תמונות Captcha | 9 התמונות שמופיעות בשלב הראשון     |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+> **טיפ:** שימו לב לסיומות של הקבצים (`.jpg`, `.png`, `.JPG`). אם התמונה החדשה שלכם היא מסוג אחר, תצטרכו לשנות את השם שלה בקוד או להמיר אותה.
+
+## 🚀 איך להריץ אצלך במחשב?
+
+1.  פתחו את הטרמינל בתיקיית הפרויקט.
+2.  הריצו את הפקודה:
+    ```bash
+    npm run dev
+    ```
+3.  פתחו בדפדפן את הכתובת: `http://localhost:3000`
+
+בהצלחה! ❤️
